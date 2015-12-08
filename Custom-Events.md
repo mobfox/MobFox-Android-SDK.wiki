@@ -16,9 +16,13 @@ Once a custom event is set up for a specific network, MobFox banners and interst
 1. Declare AdMobInterstitialActivity in your application AndroidManifest.xml file.
 AndroidManifest.xml:
 ```java
+...
+
 <activity android:name="com.mobfox.sdk.adapters.AdMobInterstitialActivity"
     android:label="@string/app_name">
 </activity>
+
+...
 ```
 1. Setup MoPub Custom Events in your MobFox [control panel](http://help.mobfox.com/Publisher-Platform/47691859/Third-Party-Ad-Networks.htm).
 1. Integrate the [Banner](https://github.com/mobfox/MobFox-Android-SDK-Core-Lib) or [Interstitial](https://github.com/mobfox/MobFox-Android-SDK-Core-Lib) you created and load it - you should get an ad from the referred MoPub AdUnit. 
