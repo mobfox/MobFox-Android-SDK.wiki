@@ -16,3 +16,15 @@ AndroidManifest.xml:
 
 ...
 ```
+1. In your AdMob control panel:
+ *  Click the ```Monetize``` tab.
+ *  Under ```All Apps``` select your app.
+ *  On the relevant ```Ad Unit```, click the ```ad sources``` link.
+ *  Click the ```+ New ad network``` button.
+ * ***Do not*** select the MobFox network from the list but rather click the ```+ Custom event``` button.
+ * In the form fill:
+    * ```Class Name``` -```GADMAdapterMobFox``` or ```GADInterstitialAdapterMobFox``` for interstitial
+    * ```Label``` - ```MobFox```
+    * ```Parameter``` - your MobFox publication hash
+
+More AdMob custom event documentation can be found here: (https://developers.google.com/admob/android/custom-events).
