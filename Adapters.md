@@ -16,6 +16,8 @@ Adapters enable you to use the MobFox SDK inside other ad networks SDK's that yo
 {"invh":"<your-publication-hash>"}
  ```
 
+![MoPub Set up Custom Native Network](https://raw.githubusercontent.com/mobfox/MobFox-Android-SDK-Core-Lib/master/resources/mopubAdapter.png)
+
 #AdMob
 1. Install the [MobFox Android SDK Core](https://github.com/mobfox/MobFox-Android-SDK-Core-Lib).
 1. Install the [AdMob Android SDK](https://developers.google.com/admob/android/download).
