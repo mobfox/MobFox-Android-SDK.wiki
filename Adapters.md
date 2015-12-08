@@ -11,10 +11,12 @@ Adapters enable you to use the MobFox SDK inside other ad networks SDK's that yo
  ```
 {"invh":"<your-publication-hash>"}
  ```
+- see screenshot below
 1. For interstitial (fullscreen) ads use the CUSTOM EVENT CLASS ```com.mobfox.sdk.adapters.MoPubInterstitialAdapter``` and in CUSTOM EVENT CLASS DATA input:
  ```
 {"invh":"<your-publication-hash>"}
  ```
+- see screenshot below
 
 #AdMob
 1. Install the [MobFox Android SDK Core](https://github.com/mobfox/MobFox-Android-SDK-Core-Lib).
