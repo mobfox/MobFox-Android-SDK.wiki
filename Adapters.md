@@ -28,3 +28,4 @@ AndroidManifest.xml:
     * ```Parameter``` - your MobFox publication hash
 
 More AdMob custom event documentation can be found here: (https://developers.google.com/admob/android/custom-events).
+1. Integrate the AdMob [Banner](https://developers.google.com/admob/android/banner) or [Interstitial](https://developers.google.com/admob/android/interstitial) you created previously and load it - you should get an ad from the referred MobFox publication. 
