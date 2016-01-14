@@ -33,6 +33,6 @@ AndroidManifest.xml:
 1. Place the [MobFox-Android-AdColony-Adapter.jar](https://github.com/mobfox/MobFox-Android-SDK-Core-Lib/tree/master/thirdPartyNetworks/AdColony) in your application's libs folder
 (next to your src folder) and add it as a dependency in your gradle.build file.
 1. Setup AdColony Custom Events in your MobFox [control panel](http://help.mobfox.com/Publisher-Platform/47691859/Third-Party-Ad-Networks.htm).
-1. It's only possible to request **Interstitial** custom event from AdColony at the moment. 
+1. It's only possible to request **Interstitial** custom events from AdColony at the moment. 
 Create a MobFox [Interstitial](https://github.com/mobfox/MobFox-Android-SDK-Core-Lib).
 1. Integrate the Interstitial you created previously and load it - you should get an ad from the referred MoPub AdColony. 
