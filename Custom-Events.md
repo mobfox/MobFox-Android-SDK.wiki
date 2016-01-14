@@ -35,4 +35,4 @@ AndroidManifest.xml:
 1. Setup AdColony Custom Events in your MobFox [control panel](http://help.mobfox.com/Publisher-Platform/47691859/Third-Party-Ad-Networks.htm).
 1. It's only possible to request **Interstitial** AdColony banners at the moment. 
 Create a MobFox [Interstitial](https://github.com/mobfox/MobFox-Android-SDK-Core-Lib).
-1. Integrate the [Interstitial](https://github.com/mobfox/MobFox-Android-SDK-Core-Lib) you created previously and load it - you should get an ad from the referred MoPub AdColony. 
+1. Integrate the Interstitial you created previously and load it - you should get an ad from the referred MoPub AdColony. 
