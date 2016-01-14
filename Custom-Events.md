@@ -36,7 +36,7 @@ AndroidManifest.xml:
 1. It's only possible to request **Interstitial** custom event ads from AdColony at the moment. 
 Create a MobFox [Interstitial](https://github.com/mobfox/MobFox-Android-SDK-Core-Lib) ad.
 1. Integrate the Interstitial ad you created previously and load it with the custom event publication ID (step 4) - you should get an ad from the referred AdColony ad.
-1. In your activity, don't forget to call AdColony resume and pause methods.
+1. In your activity, don't forget to call AdColony's resume and pause methods.
 YourActivity.java:
 ```java
 ...
