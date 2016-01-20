@@ -55,3 +55,32 @@ protected void onPause() {
 
 ...
 ```
+
+# Vungle
+1. Install the [MobFox Android SDK Core](https://github.com/mobfox/MobFox-Android-SDK-Core-Lib).
+1. Install the [Vungle Android SDK](https://v.vungle.com/sdk).
+1. Place the [MobFox-Android-Vungle-Adapter.jar](https://github.com/mobfox/MobFox-Android-SDK-Core-Lib/tree/master/thirdPartyNetworks/AdColony) in your application's libs folder
+(next to your src folder) and add it as a dependency in your gradle.build file.
+1. Setup AdColony Custom Events in your MobFox [control panel](http://help.mobfox.com/Publisher-Platform/47691859/Third-Party-Ad-Networks.htm).
+1. It's only possible to request **Interstitial** custom event ads from AdColony at the moment. 
+Create a MobFox [Interstitial](https://github.com/mobfox/MobFox-Android-SDK-Core-Lib) ad.
+1. Integrate the Interstitial ad you created previously and load it with the custom event publication ID (step 4) - you should get an ad from the referred AdColony ad.
+1. In your activity, don't forget to call AdColony's resume and pause methods.             
+YourActivity.java:
+```java
+...
+
+@Override
+protected void onResume() {
+    super.onResume();
+    AdColony.resume(this);
+}
+
+@Override
+protected void onPause() {
+    super.onPause();
+    AdColony.pause();
+}
+
+...
+```
