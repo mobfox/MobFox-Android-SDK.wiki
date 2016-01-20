@@ -59,28 +59,93 @@ protected void onPause() {
 # Vungle
 1. Install the [MobFox Android SDK Core](https://github.com/mobfox/MobFox-Android-SDK-Core-Lib).
 1. Install the [Vungle Android SDK](https://v.vungle.com/sdk).
-* sdsd
-1. Place the [MobFox-Android-Vungle-Adapter.jar](https://github.com/mobfox/MobFox-Android-SDK-Core-Lib/tree/master/thirdPartyNetworks/AdColony) in your application's libs folder
+1. In order to avoid index type conflicts, when integrating Vungle Please do not add the 'support-v4-18.0.0.jar' to the libs folder. MobFox's android support dependency imports necessary classes.
+1. Place the [MobFox-Android-Vungle-Adapter.jar](https://github.com/mobfox/MobFox-Android-SDK-Core-Lib/tree/master/thirdPartyNetworks/Vungle) in your application's libs folder
 (next to your src folder) and add it as a dependency in your gradle.build file.
-1. Setup AdColony Custom Events in your MobFox [control panel](http://help.mobfox.com/Publisher-Platform/47691859/Third-Party-Ad-Networks.htm).
+1. Setup Vungle Custom Events in your MobFox [control panel](http://help.mobfox.com/Publisher-Platform/47691859/Third-Party-Ad-Networks.htm).
 1. It's only possible to request **Interstitial** custom event ads from AdColony at the moment. 
 Create a MobFox [Interstitial](https://github.com/mobfox/MobFox-Android-SDK-Core-Lib) ad.
-1. Integrate the Interstitial ad you created previously and load it with the custom event publication ID (step 4) - you should get an ad from the referred AdColony ad.
-1. In your activity, don't forget to call AdColony's resume and pause methods.             
+1. Integrate the Interstitial ad you created previously and load it with the custom event publication ID (step 4) - you should get an ad from the referred Vungle ad.
+1. In your activity, in order to call Vungle's onPause and onResume methods, please declare another MobFox interstitial variable. The custom event interstitial returned from Vungle will be placed in this variable and will be calling Vungle's onPause and onResume methods on your activity's onPause and onResume events. See example below.          
 YourActivity.java:
 ```java
 ...
 
+public class CustomInterstitial extends Activity {
+    
+private Interstitial interstitial;
+private Interstitial custom;
+    
 @Override
-protected void onResume() {
-    super.onResume();
-    AdColony.resume(this);
+protected void onCreate(Bundle savedInstanceState) {
+    super.onCreate(savedInstanceState);
+    setContentView(R.layout.interstitial);
+
+    interstitial = new Interstitial(this);
+
+    final Activity self = this;
+
+    InterstitialListener listener = new InterstitialListener() {
+        @Override
+        public void onInterstitialLoaded(Interstitial interstitial) {
+            custom = interstitial;
+            Toast.makeText(self, "interstitial ready", Toast.LENGTH_SHORT).show();
+
+            //call show to display the interstitial when it finishes loading
+            interstitial.show();
+        }
+
+        @Override
+        public void onInterstitialFailed(Interstitial interstitial, Exception e) {
+            custom = interstitial;
+            Toast.makeText(self, e.getMessage(), Toast.LENGTH_SHORT).show();
+        }
+
+        @Override
+        public void onInterstitialClosed(Interstitial interstitial) {
+            custom = interstitial;
+            Toast.makeText(self, "interstitial closed", Toast.LENGTH_SHORT).show();
+        }
+
+        @Override
+        public void onInterstitialFinished() {
+             Toast.makeText(self, "interstitial finished", Toast.LENGTH_SHORT).show();
+        }
+
+        @Override
+        public void onInterstitialClicked(Interstitial interstitial) {
+            custom = interstitial;
+            Toast.makeText(self, "interstitial clicked", Toast.LENGTH_SHORT).show();
+        }
+
+        @Override
+        public void onInterstitialShown(Interstitial interstitial) {
+            custom = interstitial;
+            Toast.makeText(self, "interstitial shown", Toast.LENGTH_SHORT).show();
+        }
+    };
+
+    interstitial.setListener(listener);
+    interstitial.load("<your-publication-id>");
 }
 
-@Override
-protected void onPause() {
-    super.onPause();
-    AdColony.pause();
+    @Override
+    protected void onPause() {
+        super.onPause();
+        interstitial.onPause();
+        if (custom != null) {
+            custom.onPause();
+        }
+    }
+
+    @Override
+    protected void onResume() {
+        super.onResume();
+        interstitial.onResume();
+        if (custom != null) {
+            custom.onResume();
+        }
+    }
 }
 
 ...
