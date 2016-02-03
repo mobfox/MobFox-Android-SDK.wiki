@@ -1,10 +1,10 @@
 <!-- toc -->
 
-* [MoPub](##MoPub)
-* [AdMob](##AdMob)
-* [AdColony](##AdColony)
-* [Vungle](##Vungle)
-* [Facebook](##Facebook)
+* [MoPub](#mopub)
+* [AdMob](#admob)
+* [AdColony](#adcolony)
+* [Vungle](#vungle)
+* [Facebook](#facebook)
 
 <!-- toc stop -->
 
