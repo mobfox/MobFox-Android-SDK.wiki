@@ -1,5 +1,3 @@
-# Custom Events
-
 <!-- toc -->
 
 * [MoPub](#MoPub)
@@ -12,7 +10,7 @@
 
 Once a custom event is set up for a specific network, MobFox banners, interstitials and natives will get ads from that network in addition to ads from MobFox, increasing your fill rate.
 
-# MoPub
+## MoPub
 1. Install the [MobFox Android SDK Core](https://github.com/mobfox/MobFox-Android-SDK-Core-Lib).
 1. Install the [MoPub Android SDK](https://github.com/mopub/mopub-android-sdk).
 1. Place the [MobFox-Android-MoPub-Adapter.jar](https://github.com/mobfox/MobFox-Android-SDK-Core-Lib/tree/master/thirdPartyNetworks/MoPub) in your application's libs folder
@@ -20,7 +18,7 @@ Once a custom event is set up for a specific network, MobFox banners, interstiti
 1. Setup MoPub Custom Events in your MobFox [control panel](http://help.mobfox.com/Publisher-Platform/47691859/Third-Party-Ad-Networks.htm).
 1. Integrate the [Banner](https://github.com/mobfox/MobFox-Android-SDK-Core-Lib) or [Interstitial](https://github.com/mobfox/MobFox-Android-SDK-Core-Lib) you created previously and load it - you should get an ad from the referred MoPub AdUnit.  
 
-# AdMob
+## AdMob
 1. Install the [MobFox Android SDK Core](https://github.com/mobfox/MobFox-Android-SDK-Core-Lib).
 1. Install the [AdMob Android SDK](https://developers.google.com/admob/android/download).
 1. Place the [MobFox-Android-AdMob-Adapter.jar](https://github.com/mobfox/MobFox-Android-SDK-Core-Lib/tree/master/thirdPartyNetworks/AdMob) in your application's libs folder
@@ -39,7 +37,7 @@ AndroidManifest.xml:
 1. Setup MoPub Custom Events in your MobFox [control panel](http://help.mobfox.com/Publisher-Platform/47691859/Third-Party-Ad-Networks.htm).
 1. Integrate the [Banner](https://github.com/mobfox/MobFox-Android-SDK-Core-Lib) or [Interstitial](https://github.com/mobfox/MobFox-Android-SDK-Core-Lib) you created previously and load it - you should get an ad from the referred AdMob AdUnit. 
 
-# AdColony
+## AdColony
 1. Install the [MobFox Android SDK Core](https://github.com/mobfox/MobFox-Android-SDK-Core-Lib).
 1. Install the [AdColony Android SDK](https://github.com/AdColony/AdColony-Android-SDK).
 1. Place the [MobFox-Android-AdColony-Adapter.jar](https://github.com/mobfox/MobFox-Android-SDK-Core-Lib/tree/master/thirdPartyNetworks/AdColony) in your application's libs folder
@@ -68,7 +66,7 @@ protected void onPause() {
 ...
 ```
 
-# Vungle
+## Vungle
 1. Install the [MobFox Android SDK Core](https://github.com/mobfox/MobFox-Android-SDK-Core-Lib).
 1. Install the [Vungle Android SDK](https://v.vungle.com/sdk).
 1. In order to avoid index type conflicts, when integrating Vungle Please do not add the 'support-v4-18.0.0.jar' to the libs folder. MobFox's android support dependency imports necessary classes.
@@ -163,7 +161,7 @@ protected void onCreate(Bundle savedInstanceState) {
 ...
 ```
 
-# Facebook
+## Facebook
 1. Install the [MobFox Android SDK Core](https://github.com/mobfox/MobFox-Android-SDK-Core-Lib).
 1. Install the [Facebook Android SDK](https://developers.facebook.com/docs/android).
 1. Place the [MobFox-Android-Facebook-Adapter.jar](https://github.com/mobfox/MobFox-Android-SDK-Core-Lib/tree/master/thirdPartyNetworks/Facebook) in your application's libs folder
