@@ -1,3 +1,18 @@
+<!-- toc -->
+
+* [Prerequisites](#prerequisites)
+* [Installation](#installation)
+  * [Gradle Installation](#option-1-gradle-installation)
+  * [Jar Installation](#option-2-jar-installation)
+* [Usage](#usage)
+  * [Banner Ad](#banner)
+  * [Interstitial Ad](#interstitial)
+  * [Native Ad](#native-ad)
+  * [Custom Events](#custom-events)
+  * [Adapters](#adapters)
+
+<!-- toc stop -->
+
 Once a custom event is set up for a specific network, MobFox banners, interstitials and natives will get ads from that network in addition to ads from MobFox, increasing your fill rate.
 
 # MoPub
