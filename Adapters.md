@@ -2,7 +2,7 @@ Adapters enable you to use the MobFox SDK inside other ad networks SDK's that yo
 
 # MoPub
 
-1. Install the [MobFox Android SDK Core](https://github.com/mobfox/MobFox-Android-SDK-Core-Lib).
+1. Install the [MobFox Android SDK Core](https://github.com/mobfox/MobFox-Android-SDK-Core-Lib#installation).
 1. Install the [MoPub Android SDK](https://github.com/mopub/mopub-android-sdk).
 1. Place the [MobFox-Android-MoPub-Adapter.jar](https://github.com/mobfox/MobFox-Android-SDK-Core-Lib/tree/master/thirdPartyNetworks/MoPub) in your application's libs folder
 (next to your src folder) and add it as a dependency in your gradle.build file.
