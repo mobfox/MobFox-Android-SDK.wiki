@@ -27,7 +27,9 @@ In your MoPub integration code create a new HashMap, and put the extra data in i
 Map<String, Object> localExtras = new HashMap<>();
 localExtras.put("gender", gender);
 ```
-location:
+* location:
+   * 
+
 
 key: "location"
 
