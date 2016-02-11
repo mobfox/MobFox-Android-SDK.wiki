@@ -20,6 +20,27 @@ and in CUSTOM EVENT CLASS DATA input:
 Use your required MobFox's publication hash.
 ![MoPub Set up Custom Native Network](https://raw.githubusercontent.com/mobfox/MobFox-Android-SDK-Core-Lib/master/resources/mopubAdapter.png)
 1. Now, when calling your MoPub ads, you should get the respective MobFox ads.
+1. Extra data can be passed to MobFox using the MoPub's localExtras object. 
+"gender", "age" and "location" are supported at the moment.
+In your MoPub integration code create a new HashMap, and put the extra data in it (e.g. "gender"):
+```java
+Map<String, Object> localExtras = new HashMap<>();
+localExtras.put("gender", gender);
+```
+location:
+key: "location"
+format: Location (java class)
+key: "gender"
+format: "String"
+value: m|f
+age:
+key: "age"
+format: Integer
+After putting all the data 
+```java
+Map<String, Object> localExtras = new HashMap<>();
+localExtras.put("gender", gender);
+```
 
 #AdMob
 1. Install the [MobFox Android SDK Core](https://github.com/mobfox/MobFox-Android-SDK-Core-Lib).
