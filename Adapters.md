@@ -24,31 +24,28 @@ Use your required MobFox's publication hash.
 "gender", "age" and "location" are supported at the moment.
 In your MoPub integration code create a new HashMap, and put the extra data in it (e.g. "gender"):
 ```java
+// ...
 Map<String, Object> localExtras = new HashMap<>();
 localExtras.put("gender", gender);
+// ...
 ```
 * location:
-   * 
-
-
-key: "location"
-
-format: Location (java class)
-
-key: "gender"
-
-format: "String"
-
-value: m|f
-
-age:
-key: "age"
-format: Integer
-After putting all the data 
+   * key: "location"
+   * format: Location (java class)
+* gender:
+   * key: "gender"
+   * format: String
+   * value: "m|f"
+* age:
+   * key: "age"
+   * format: Integer
+After putting all the data needed in the localExtras HashMap, pass it to the moPubView object: 
 ```java
-Map<String, Object> localExtras = new HashMap<>();
-localExtras.put("gender", gender);
+// ...
+moPubView.setLocalExtras(localExtras);
+// ...
 ```
+The data will be appended to your MobFox request.
 
 #AdMob
 1. Install the [MobFox Android SDK Core](https://github.com/mobfox/MobFox-Android-SDK-Core-Lib).
