@@ -11,19 +11,13 @@ Adapters enable you to use the MobFox SDK inside other ad networks SDK's that yo
 1. Create a MobFox [publication](http://help.mobfox.com/Publisher-Platform/).
 1. See the docs in MoPub for implementing [custom networks](https://dev.twitter.com/mopub/ui-setup/network-setup-custom-native) on the MoPub ads previously created.
 1. For banner ads use this CUSTOM EVENT CLASS ```com.mobfox.sdk.adapters.MoPubBannerAdapter``` 
-
 and in CUSTOM EVENT CLASS DATA input: 
 ```{"invh":"<your-publication-hash>"}```
-
 Use your required MobFox's publication hash.
-
 1. For interstitial (fullscreen) ads use this CUSTOM EVENT CLASS ```com.mobfox.sdk.adapters.MoPubInterstitialAdapter```
-
 and in CUSTOM EVENT CLASS DATA input: 
 ```{"invh":"<your-publication-hash>"}```
-
 Use your required MobFox's publication hash.
-
 ![MoPub Set up Custom Native Network](https://raw.githubusercontent.com/mobfox/MobFox-Android-SDK-Core-Lib/master/resources/mopubAdapter.png)
 1. Now, when calling your MoPub ads, you should get the respective MobFox ads.
 
