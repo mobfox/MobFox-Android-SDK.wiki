@@ -8,8 +8,7 @@ Adapters enable you to use the MobFox SDK inside other ad networks SDK's that yo
 (next to your src folder).
 1. Add MobFox-Android-MoPub-Adapter.jar as a dependency in your gradle.build file.
 1. See the docs in MoPub for implementing [custom networks](https://dev.twitter.com/mopub/ui-setup/network-setup-custom-native).
-1. For banner ads use this CUSTOM EVENT CLASS 
-```com.mobfox.sdk.adapters.MoPubBannerAdapter``` 
+1. For banner ads use this CUSTOM EVENT CLASS ```com.mobfox.sdk.adapters.MoPubBannerAdapter``` 
 
 and in CUSTOM EVENT CLASS DATA input:
  ```
