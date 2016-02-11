@@ -28,11 +28,17 @@ Map<String, Object> localExtras = new HashMap<>();
 localExtras.put("gender", gender);
 ```
 location:
+
 key: "location"
+
 format: Location (java class)
+
 key: "gender"
+
 format: "String"
+
 value: m|f
+
 age:
 key: "age"
 format: Integer
