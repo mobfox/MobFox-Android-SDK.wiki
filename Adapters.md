@@ -39,6 +39,7 @@ localExtras.put("gender", gender);
 * age:
    * key: "age"
    * format: Integer
+
 After putting all the data needed in the localExtras HashMap, pass it to the moPubView object: 
 ```java
 // ...
