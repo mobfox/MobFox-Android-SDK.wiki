@@ -71,7 +71,7 @@ AndroidManifest.xml:
  *  Click the ```+ New ad network``` button.
  * ***Do not*** select the MobFox network from the list but rather click the ```+ Custom event``` button.
  * In the form fill:
-    * ```Class Name``` -```GADMAdapterMobFox``` or ```GADInterstitialAdapterMobFox``` for interstitial
+    * ```Class Name``` -```com.mobfox.sdk.adapters.AdMobBannerAdapter``` or ```com.mobfox.sdk.adapters.AdMobInterstitialAdapter``` for interstitial
     * ```Label``` - ```MobFox```
     * ```Parameter``` - your MobFox publication hash
 
