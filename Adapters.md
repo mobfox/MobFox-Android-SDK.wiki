@@ -52,18 +52,7 @@ The data will be appended to your MobFox request.
 1. Install the [MobFox Android SDK Core](https://github.com/mobfox/MobFox-Android-SDK-Core-Lib).
 1. Install the [AdMob Android SDK](https://developers.google.com/admob/android/download).
 1. Place the [MobFox-Android-AdMob-Adapter.jar](https://github.com/mobfox/MobFox-Android-SDK-Core-Lib/tree/master/thirdPartyNetworks/AdMob) in your application's libs folder
-(next to your src folder) and add it as a dependency in your gradle.build file.
-1. Declare AdMobInterstitialActivity in your application AndroidManifest.xml file.
-AndroidManifest.xml:
-```java
-...
-
-<activity android:name="com.mobfox.sdk.adapters.AdMobInterstitialActivity"
-    android:label="@string/app_name">
-</activity>
-
-...
-```
+(next to your src folder) and add it as a dependency in your ```gradle.build``` file.
 1. In your AdMob control panel:
  *  Click the ```Monetize``` tab.
  *  Under ```All Apps``` select your app.
@@ -77,3 +66,22 @@ AndroidManifest.xml:
 
 More AdMob custom event documentation can be found here: (https://developers.google.com/admob/android/custom-events).
 1. Integrate the AdMob [Banner](https://developers.google.com/admob/android/banner) or [Interstitial](https://developers.google.com/admob/android/interstitial) you created previously and load it - you should get an ad from the referred MobFox publication. 
+
+#DFP
+1. Install the [MobFox Android SDK Core](https://github.com/mobfox/MobFox-Android-SDK-Core-Lib).
+1. Install the [DFP Android SDK](https://developers.google.com/mobile-ads-sdk/docs/dfp/android/quick-start).
+1. Place the [MobFox-Android-AdMob-Adapter.jar](https://github.com/mobfox/MobFox-Android-SDK-Core-Lib/tree/master/thirdPartyNetworks/AdMob) in your application's libs folder
+(next to your src folder) and add it as a dependency in your ```gradle.build``` file.
+1. In your DFP control panel:
+ *  Click the ```Monetize``` tab.
+ *  Under ```All Apps``` select your app.
+ *  On the relevant ```Ad Unit```, click the ```ad sources``` link.
+ *  Click the ```+ New ad network``` button.
+ * ***Do not*** select the MobFox network from the list but rather click the ```+ Custom event``` button.
+ * In the form fill:
+    * ```Class Name``` -```com.mobfox.sdk.adapters.DFPBannerAdapter``` or ```com.mobfox.sdk.adapters.DFPInterstitialAdapter.java``` for interstitial
+    * ```Label``` - ```MobFox```
+    * ```Parameter``` - your MobFox publication hash
+
+More DFP custom event documentation can be found here: (https://developers.google.com/mobile-ads-sdk/docs/dfp/android/custom-events).
+1. Integrate the DFP [Banner](https://developers.google.com/mobile-ads-sdk/docs/dfp/android/banner) or [Interstitial](https://developers.google.com/mobile-ads-sdk/docs/dfp/android/interstitial) you created previously and load it - you should get an ad from the referred MobFox publication. 
