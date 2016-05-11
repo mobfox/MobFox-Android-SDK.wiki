@@ -5,6 +5,7 @@
 * [AdColony](#adcolony)
 * [Vungle](#vungle)
 * [Facebook](#facebook)
+* [Writing Custom Events](#writing-custom-events)
 
 <!-- toc stop -->
 
@@ -167,4 +168,22 @@ protected void onCreate(Bundle savedInstanceState) {
 1. Place the [MobFox-Android-Facebook-Adapter.jar](https://github.com/mobfox/MobFox-Android-SDK-Core-Lib/tree/master/thirdPartyNetworks/Facebook) in your application's libs folder
 (next to your src folder) and add it as a dependency in your gradle.build file.
 1. Setup Facebook Custom Events in your MobFox [control panel](http://help.mobfox.com/Publisher-Platform/47691859/Third-Party-Ad-Networks.htm).
-1. Integrate a MobFox [banner](https://github.com/mobfox/MobFox-Android-SDK-Core-Lib#banner), [Interstitial](https://github.com/mobfox/MobFox-Android-SDK-Core-Lib#interstitial) or [Native](https://github.com/mobfox/MobFox-Android-SDK-Core-Lib#native-ad) and load it with the custom event publication ID (step 4) - you should get an ad from the referred Facebook netwrok.
+1. Integrate a MobFox [banner](https://github.com/mobfox/MobFox-Android-SDK-Core-Lib#banner), [Interstitial](https://github.com/mobfox/MobFox-Android-SDK-Core-Lib#interstitial) or [Native](https://github.com/mobfox/MobFox-Android-SDK-Core-Lib#native-ad) and load it with the custom event publication ID (step 4) - you should get an ad from the referred Facebook network.
+
+## Writing Custom Events
+
+### Banner
+You must implement the following interface:
+```java
+package com.mobfox.sdk.customevents;
+
+import android.content.Context;
+import java.util.Map;
+
+public interface CustomEventBanner {
+    void loadAd(Context context, CustomEventBannerListener listener, String networkID, Map<String, Object> params);
+}
+
+```
+
+If the name of the network you are writing the custom event to is ```XXX``` your custom event class must be named ```com.mobfox.sdk.customevents.XXX```.
