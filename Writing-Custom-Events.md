@@ -32,7 +32,7 @@ public interface CustomEventBannerListener {
 
 ## MoPub Custom Event Example
 
-### MoPub.java
+#### MoPub.java
 ```java
 package com.mobfox.sdk.customevents;
 
@@ -135,7 +135,7 @@ public interface CustomEventInterstitialListener {
 
 ## MoPub Custom Event Interstitial Example
 
-### MoPubInterstitial.java
+#### MoPubInterstitial.java
 ```java
 package com.mobfox.sdk.customevents;
 
