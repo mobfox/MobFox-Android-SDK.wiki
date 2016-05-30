@@ -171,36 +171,4 @@ protected void onCreate(Bundle savedInstanceState) {
 1. Integrate a MobFox [banner](https://github.com/mobfox/MobFox-Android-SDK-Core-Lib#banner), [Interstitial](https://github.com/mobfox/MobFox-Android-SDK-Core-Lib#interstitial) or [Native](https://github.com/mobfox/MobFox-Android-SDK-Core-Lib#native-ad) and load it with the custom event publication ID (step 4) - you should get an ad from the referred Facebook network.
 
 ## Writing Custom Events
-
-### Banner
-You must implement the following interface:
-```java
-package com.mobfox.sdk.customevents;
-
-import android.content.Context;
-import java.util.Map;
-
-public interface CustomEventBanner {
-    void loadAd(Context context, CustomEventBannerListener listener, String networkID, Map<String, Object> params);
-}
-
-```
-
-If the name of the network you are writing the custom event to is ```XXX``` your custom event class must be named ```com.mobfox.sdk.customevents.XXX```.
-
-### Interstitial
-You must implement the following interface:
-```java
-package com.mobfox.sdk.customevents;
-
-import android.content.Context;
-
-import java.util.Map;
-
-public interface CustomEventInterstitial {
-    void loadInterstitial(Context context, CustomEventInterstitialListener listener, String networkID, Map<String, Object> params);
-    void showInterstitial();
-}
-```
-
-If the name of the network you are writing the custom event to is ```XXX``` your custom event class must be named ```com.mobfox.sdk.customevents.XXXInterstitial```.
+[Writing Custom Events](Writing-Custom-Events)
