@@ -117,3 +117,89 @@ public interface CustomEventInterstitial {
 ```
 
 If the name of the network you are writing the custom event to is ```XXX``` your custom event class must be named ```com.mobfox.sdk.customevents.XXXInterstitial```.
+
+## Reporting Events
+You must also call the methods of the supplied ```CustomEventInterstitialListener``` when appropriate:
+```java
+package com.mobfox.sdk.customevents;
+
+public interface CustomEventInterstitialListener {
+    void onInterstitialLoaded(CustomEventInterstitial interstitial);
+    void onInterstitialFailed(CustomEventInterstitial interstitial, Exception e);
+    void onInterstitialClosed(CustomEventInterstitial interstitial);
+    void onInterstitialFinished();
+    void onInterstitialClicked(CustomEventInterstitial interstitial);
+    void onInterstitialShown(CustomEventInterstitial interstitial);
+}
+```
+
+## MoPub Custom Event Interstitial Example
+
+### MoPubInterstitial.java
+```java
+package com.mobfox.sdk.customevents;
+
+import android.app.Activity;
+import android.content.Context;
+import android.util.Log;
+
+import com.mopub.mobileads.MoPubErrorCode;
+
+import java.util.Map;
+
+public class MoPubInterstitial implements CustomEventInterstitial {
+    String tag = "MobFoxAdapter";
+    com.mopub.mobileads.MoPubInterstitial mInterstitial;
+    MoPubInterstitial self;
+
+    public MoPubInterstitial() {
+        Log.d(tag, "MobFox AdMob Custom >> constructor");
+    }
+
+    @Override
+    public void loadInterstitial(Context context, final CustomEventInterstitialListener listener, String networkID, Map<String, Object> params) {
+        Log.d(tag, "MobFox AdMob Custom >> loadInterstitial");
+        self = this;
+        mInterstitial = new com.mopub.mobileads.MoPubInterstitial((Activity)context, networkID);
+        mInterstitial.setInterstitialAdListener(new com.mopub.mobileads.MoPubInterstitial.InterstitialAdListener() {
+            @Override
+            public void onInterstitialLoaded(com.mopub.mobileads.MoPubInterstitial interstitial) {
+                Log.d(tag, "MobFox AdMob Custom >> loaded");
+                listener.onInterstitialLoaded(self);
+            }
+
+            @Override
+            public void onInterstitialFailed(com.mopub.mobileads.MoPubInterstitial interstitial, MoPubErrorCode errorCode) {
+                Log.d(tag, "MobFox AdMob Custom >> failed");
+                listener.onInterstitialFailed(self, new Exception("errorCode: " + errorCode));
+            }
+
+            @Override
+            public void onInterstitialShown(com.mopub.mobileads.MoPubInterstitial interstitial) {
+                Log.d(tag, "MobFox AdMob Custom >> shown");
+                listener.onInterstitialShown(self);
+            }
+
+            @Override
+            public void onInterstitialClicked(com.mopub.mobileads.MoPubInterstitial interstitial) {
+                Log.d(tag, "MobFox AdMob Custom >> clicked");
+                listener.onInterstitialClicked(self);
+            }
+
+            @Override
+            public void onInterstitialDismissed(com.mopub.mobileads.MoPubInterstitial interstitial) {
+                Log.d(tag, "MobFox AdMob Custom >> dismissed");
+                listener.onInterstitialClosed(self);
+            }
+        });
+        mInterstitial.load();
+    }
+
+    @Override
+    public void showInterstitial() {
+        if (mInterstitial == null)
+            return;
+        mInterstitial.show();
+    }
+}
+```
