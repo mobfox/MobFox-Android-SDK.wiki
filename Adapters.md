@@ -65,7 +65,7 @@ The data will be appended to your MobFox request.
     * ```Parameter``` - your MobFox publication hash
 
 More AdMob custom event documentation can be found here: (https://developers.google.com/admob/android/custom-events).
-1. Integrate the AdMob [Banner](https://developers.google.com/admob/android/banner) or [Interstitial](https://developers.google.com/admob/android/interstitial) you created previously and load it - you should get an ad from the referred MobFox publication. 
+Integrate the AdMob [Banner](https://developers.google.com/admob/android/banner) or [Interstitial](https://developers.google.com/admob/android/interstitial) you created previously and load it - you should get an ad from the referred MobFox publication. 
 
 #DFP
 1. Install the [MobFox Android SDK Core](https://github.com/mobfox/MobFox-Android-SDK-Core-Lib).
@@ -84,4 +84,4 @@ More AdMob custom event documentation can be found here: (https://developers.goo
     * ```Parameter``` - your MobFox publication hash
 
 More DFP custom event documentation can be found here: (https://developers.google.com/mobile-ads-sdk/docs/dfp/android/custom-events).
-1. Integrate the DFP [Banner](https://developers.google.com/mobile-ads-sdk/docs/dfp/android/banner) or [Interstitial](https://developers.google.com/mobile-ads-sdk/docs/dfp/android/interstitial) you created previously and load it - you should get an ad from the referred MobFox publication. 
+Integrate the DFP [Banner](https://developers.google.com/mobile-ads-sdk/docs/dfp/android/banner) or [Interstitial](https://developers.google.com/mobile-ads-sdk/docs/dfp/android/interstitial) you created previously and load it - you should get an ad from the referred MobFox publication. 
