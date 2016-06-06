@@ -64,7 +64,7 @@ The data will be appended to your MobFox request.
     * ```Label``` - ```MobFox```
     * ```Parameter``` - your MobFox publication hash
 
-More AdMob custom event documentation can be found here: (https://developers.google.com/admob/android/custom-events).
+More AdMob custom event documentation can be found here: https://developers.google.com/admob/android/custom-events.
 Integrate the AdMob [Banner](https://developers.google.com/admob/android/banner) or [Interstitial](https://developers.google.com/admob/android/interstitial) you created previously and load it - you should get an ad from the referred MobFox publication. 
 
 #DFP
@@ -83,5 +83,5 @@ Integrate the AdMob [Banner](https://developers.google.com/admob/android/banner)
     * ```Label``` - ```MobFox```
     * ```Parameter``` - your MobFox publication hash
 
-More DFP custom event documentation can be found here: (https://developers.google.com/mobile-ads-sdk/docs/dfp/android/custom-events).
+More DFP custom event documentation can be found here: https://developers.google.com/mobile-ads-sdk/docs/dfp/android/custom-events.
 Integrate the DFP [Banner](https://developers.google.com/mobile-ads-sdk/docs/dfp/android/banner) or [Interstitial](https://developers.google.com/mobile-ads-sdk/docs/dfp/android/interstitial) you created previously and load it - you should get an ad from the referred MobFox publication. 
