@@ -58,11 +58,9 @@ The data will be appended to your MobFox request.
  *  Under ```All Apps``` select your app.
  *  On the relevant ```Ad Unit```, click the ```ad sources``` link.
  *  Click the ```+ New ad network``` button.
- * ***Do not*** select the MobFox network from the list but rather click the ```+ Custom event``` button.
+ * select the ***MobFox*** network from the list.
  * In the form fill:
-    * ```Class Name``` -```com.mobfox.sdk.adapters.AdMobBannerAdapter``` or ```com.mobfox.sdk.adapters.AdMobInterstitialAdapter``` for interstitial
-    * ```Label``` - ```MobFox```
-    * ```Parameter``` - your MobFox publication hash
+    * ```Publisher Site ID``` - your MobFox publication hash
 
 More AdMob custom event documentation can be found here: https://developers.google.com/admob/android/custom-events.
 
