@@ -63,7 +63,8 @@ The data will be appended to your MobFox request.
     * ```Class Name``` - com.mobfox.adapter.MobFoxAdapter.
     * ```Label``` - MobFoxAdapter.
     * ```Publisher Site ID``` - your MobFox publication hash.
-1.![AdMob Set up Custom Native Network](https://raw.githubusercontent.com/mobfox/MobFox-Android-SDK-Core-Lib/master/resources/admobAdapter.png)
+
+ththththt
 More AdMob custom event documentation can be found here: https://developers.google.com/admob/android/custom-events.
 
 #DFP
