@@ -168,8 +168,9 @@ protected void onCreate(Bundle savedInstanceState) {
 1. While integrating Woobi SDK in your app keep the “appId” Woobi provides you.
 1. Place the [Woobi-MobFox-1.0.0.jar](https://github.com/mobfox/MobFox-Android-SDK-Core-Lib/tree/master/thirdPartyNetworks/Woobi) in your application's libs folder
 (next to your src folder) and add it as a dependency in your gradle.build file.
-1. Configuring Wooib’s plugin: Please set up Woobi’s plugin in your app, before
-calling MobFox’s Interstitial.load():
+1. Configuring Wooib’s plugin:
+
+Please set up Woobi’s plugin in your app, before calling MobFox’s Interstitial.load():
 ○ To select interstitial Type: call WoobiMobFox.setWoobiAdToShow
 (WoobiMobFox.WOOBI_AD.<PrefferedIAdType>​) PrefferedIAdType = {VIDGET, DISPLAY,
 CAROUSEL}
