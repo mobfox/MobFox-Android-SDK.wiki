@@ -36,8 +36,8 @@ AndroidManifest.xml:
 
 ...
 ```
-1. Setup MoPub Custom Events in your MobFox [control panel](http://help.mobfox.com/Publisher-Platform/47691859/Third-Party-Ad-Networks.htm).
-1. Integrate the [Banner](https://github.com/mobfox/MobFox-Android-SDK-Core-Lib) or [Interstitial](https://github.com/mobfox/MobFox-Android-SDK-Core-Lib) you created previously and load it - you should get an ad from the referred AdMob AdUnit. 
+1. Setup AdMob Custom Events in your MobFox [control panel](http://help.mobfox.com/Publisher-Platform/47691859/Third-Party-Ad-Networks.htm).
+1. Integrate the [Banner](https://github.com/mobfox/MobFox-Android-SDK-Core-Lib) or [Interstitial](https://github.com/mobfox/MobFox-Android-SDK-Core-Lib) ads you created previously and load it - you should get an ad from the referred AdMob AdUnit. 
 
 ## AdColony
 1. Install the [MobFox Android SDK Core](https://github.com/mobfox/MobFox-Android-SDK-Core-Lib).
