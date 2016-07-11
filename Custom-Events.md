@@ -162,6 +162,24 @@ protected void onCreate(Bundle savedInstanceState) {
 ...
 ```
 
+## Woobi
+1. Install the [MobFox Android SDK Core](https://github.com/mobfox/MobFox-Android-SDK-Core-Lib).
+1. Download and Integrate the Woobi Android SDK, follow instructions in [Here](http://more.woobi.com/woobi-sdk-integration).
+1. While integrating Woobi SDK in your app keep the “appId” Woobi provides you.
+1. Place the [Woobi-MobFox-1.0.0.jar](https://github.com/mobfox/MobFox-Android-SDK-Core-Lib/tree/master/thirdPartyNetworks/Woobi) in your application's libs folder
+(next to your src folder) and add it as a dependency in your gradle.build file.
+1. Configuring Wooib’s plugin: Please set up Woobi’s plugin in your app, before
+calling MobFox’s Interstitial.load():
+○ To select interstitial Type: call WoobiMobFox.setWoobiAdToShow
+(WoobiMobFox.WOOBI_AD.<PrefferedIAdType>​) PrefferedIAdType = {VIDGET, DISPLAY,
+CAROUSEL}
+○ Set up Woobi’s AppId: provide the Woobi SDK integration appId to the plugin
+using the WoobiMobFox.setWoobiAppId method.
+○ Set up a clientId (optional): If you wish to set up a client id use
+WoobiMobFox.setWoobiClientId method.
+1. Setup Woobi Custom Events in your MobFox [control panel](http://help.mobfox.com/Publisher-Platform/47691859/Third-Party-Ad-Networks.htm) and add Woobi as a "Custom Event".
+1. Integrate a MobFox [Interstitial](https://github.com/mobfox/MobFox-Android-SDK-Core-Lib#interstitial) and load it with the custom event publication ID (step 4) - you should get an ad from the referred Woobi network.
+
 ## Facebook
 1. Install the [MobFox Android SDK Core](https://github.com/mobfox/MobFox-Android-SDK-Core-Lib).
 1. Install the [Facebook Android SDK](https://developers.facebook.com/docs/android).
