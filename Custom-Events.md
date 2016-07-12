@@ -5,6 +5,7 @@
 * [DFP](#dfp)
 * [Chartboost](#chartboost)
 * [AdColony](#adcolony)
+* [Supersonic](#supersonic)
 * [Vungle](#vungle)
 * [Woobi](#woobi)
 * [Facebook](#facebook)
@@ -74,6 +75,14 @@ protected void onPause() {
 
 ...
 ```
+
+## Supersonic
+1. Install the [MobFox Android SDK Core](https://github.com/mobfox/MobFox-Android-SDK-Core-Lib#installation).
+1. Install the [Supersonic Android SDK](https://developers.supersonic.com/android/sdk-integration/android-sdk/).
+1. Place the [MobFox-Android-Supersonic-Adapter.jar](https://github.com/mobfox/MobFox-Android-SDK-Core-Lib/tree/master/thirdPartyNetworks/Supersonic) in your application's libs folder
+(next to your src folder) and add it as a dependency in your gradle.build file.
+1. Setup Supersonic Custom Events in your MobFox [control panel](http://help.mobfox.com/Publisher-Platform/47691859/Third-Party-Ad-Networks.htm).
+1. Integrate the [Interstitial](https://github.com/mobfox/MobFox-Android-SDK-Core-Lib#interstitial) you created previously and load it - you should get an ad from Supersonic.
 
 ## Vungle
 1. Install the [MobFox Android SDK Core](https://github.com/mobfox/MobFox-Android-SDK-Core-Lib).
