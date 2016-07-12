@@ -3,6 +3,7 @@
 * [MoPub](#mopub)
 * [AdMob](#admob)
 * [DFP](#dfp)
+* [Chartboost](#chartboost)
 * [AdColony](#adcolony)
 * [Vungle](#vungle)
 * [Woobi](#woobi)
@@ -46,7 +47,15 @@ AndroidManifest.xml:
 1. Place the [MobFox-Android-DFP-Adapter.jar](https://github.com/mobfox/MobFox-Android-SDK-Core-Lib/tree/master/thirdPartyNetworks/DFP) in your application's libs folder
 (next to your src folder) and add it as a dependency in your gradle.build file.
 1. Setup DFP Custom Events in your MobFox [control panel](http://help.mobfox.com/Publisher-Platform/47691859/Third-Party-Ad-Networks.htm).
-1. Integrate the [Banner](https://github.com/mobfox/MobFox-Android-SDK-Core-Lib#banner) or [Interstitial](https://github.com/mobfox/MobFox-Android-SDK-Core-Lib#interstitial) you created previously and load it - you should get an ad from the referred DFP AdUnit.  
+1. Integrate the [Banner](https://github.com/mobfox/MobFox-Android-SDK-Core-Lib#banner) or [Interstitial](https://github.com/mobfox/MobFox-Android-SDK-Core-Lib#interstitial) you created previously and load it - you should get an ad from the referred DFP AdUnit.
+
+## Chartboost
+1. Install the [MobFox Android SDK Core](https://github.com/mobfox/MobFox-Android-SDK-Core-Lib#installation).
+1. Install the [Chartboost Android SDK](https://answers.chartboost.com/hc/en-us/articles/201219545-Download-Integrate-the-Chartboost-SDK-for-Android).
+1. Place the [MobFox-Android-Chartboost-Adapter.jar](https://github.com/mobfox/MobFox-Android-SDK-Core-Lib/tree/master/thirdPartyNetworks/Chartboost) in your application's libs folder
+(next to your src folder) and add it as a dependency in your gradle.build file.
+1. Setup Chartboost Custom Events in your MobFox [control panel](http://help.mobfox.com/Publisher-Platform/47691859/Third-Party-Ad-Networks.htm).
+1. Integrate the [Interstitial](https://github.com/mobfox/MobFox-Android-SDK-Core-Lib#interstitial) you created previously and load it - you should get an ad from Chartboost.
 
 ## AdColony
 1. Install the [MobFox Android SDK Core](https://github.com/mobfox/MobFox-Android-SDK-Core-Lib).
