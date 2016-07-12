@@ -68,17 +68,9 @@ More AdMob custom event documentation can be found here: https://developers.goog
 #DFP
 1. Install the [MobFox Android SDK Core](https://github.com/mobfox/MobFox-Android-SDK-Core-Lib).
 1. Install the [DFP Android SDK](https://developers.google.com/mobile-ads-sdk/docs/dfp/android/quick-start).
-1. Place the [MobFox-Android-AdMob-Adapter.jar](https://github.com/mobfox/MobFox-Android-SDK-Core-Lib/tree/master/thirdPartyNetworks/AdMob) in your application's libs folder
+1. Place the [MobFox-Android-DFP-Adapter.jar](https://github.com/mobfox/MobFox-Android-SDK-Core-Lib/tree/master/thirdPartyNetworks/DFP) in your application's libs folder
 (next to your src folder) and add it as a dependency in your ```gradle.build``` file.
-1. In your DFP control panel:
- *  Click the ```Monetize``` tab.
- *  Under ```All Apps``` select your app.
- *  On the relevant ```Ad Unit```, click the ```ad sources``` link.
- *  Click the ```+ New ad network``` button.
- * ***Do not*** select the MobFox network from the list but rather click the ```+ Custom event``` button.
- * In the form fill:
-    * ```Class Name``` -```com.mobfox.sdk.adapters.DFPBannerAdapter``` or ```com.mobfox.sdk.adapters.DFPInterstitialAdapter.java``` for interstitial
-    * ```Label``` - ```MobFox```
-    * ```Parameter``` - your MobFox publication hash
+1. In your DFP creative select the MobFox network and put in your MobFox publication hash.
 
+![AdMob Set up Custom Native Network](https://raw.githubusercontent.com/mobfox/MobFox-Android-SDK-Core-Lib/master/resources/DFPAdapter.png)
 More DFP custom event documentation can be found here: https://developers.google.com/mobile-ads-sdk/docs/dfp/android/custom-events.
