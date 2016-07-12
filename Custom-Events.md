@@ -27,17 +27,6 @@ Once a custom event is set up for a specific network, MobFox banners, interstiti
 1. Install the [AdMob Android SDK](https://developers.google.com/admob/android/download).
 1. Place the [MobFox-Android-AdMob-Adapter.jar](https://github.com/mobfox/MobFox-Android-SDK-Core-Lib/tree/master/thirdPartyNetworks/AdMob) in your application's libs folder
 (next to your src folder) and add it as a dependency in your gradle.build file.
-1. Declare AdMobInterstitialActivity in your application AndroidManifest.xml file.
-AndroidManifest.xml:
-```java
-...
-
-<activity android:name="com.mobfox.sdk.adapters.AdMobInterstitialActivity"
-    android:label="@string/app_name">
-</activity>
-
-...
-```
 1. Setup AdMob Custom Events in your MobFox [control panel](http://help.mobfox.com/Publisher-Platform/47691859/Third-Party-Ad-Networks.htm).
 1. Integrate the [Banner](https://github.com/mobfox/MobFox-Android-SDK-Core-Lib) or [Interstitial](https://github.com/mobfox/MobFox-Android-SDK-Core-Lib) ads you created previously and load it - you should get an ad from the referred AdMob AdUnit. 
 
