@@ -72,5 +72,5 @@ More AdMob custom event documentation can be found here: https://developers.goog
 (next to your src folder) and add it as a dependency in your ```gradle.build``` file.
 1. In your DFP creative select the MobFox network and put in your MobFox publication hash.
 
-![AdMob Set up Custom Native Network](https://raw.githubusercontent.com/mobfox/MobFox-Android-SDK-Core-Lib/master/resources/DFPAdapter.png)
+![DFP Set up Custom Native Network](https://raw.githubusercontent.com/mobfox/MobFox-Android-SDK-Core-Lib/master/resources/DFPAdapter.png)
 More DFP custom event documentation can be found here: https://developers.google.com/mobile-ads-sdk/docs/dfp/android/custom-events.
