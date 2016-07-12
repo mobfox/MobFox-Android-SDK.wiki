@@ -2,6 +2,7 @@
 
 * [MoPub](#mopub)
 * [AdMob](#admob)
+* [DFP](#dfp)
 * [AdColony](#adcolony)
 * [Vungle](#vungle)
 * [Woobi](#woobi)
@@ -38,6 +39,14 @@ AndroidManifest.xml:
 ```
 1. Setup AdMob Custom Events in your MobFox [control panel](http://help.mobfox.com/Publisher-Platform/47691859/Third-Party-Ad-Networks.htm).
 1. Integrate the [Banner](https://github.com/mobfox/MobFox-Android-SDK-Core-Lib) or [Interstitial](https://github.com/mobfox/MobFox-Android-SDK-Core-Lib) ads you created previously and load it - you should get an ad from the referred AdMob AdUnit. 
+
+## DFP
+1. Install the [MobFox Android SDK Core](https://github.com/mobfox/MobFox-Android-SDK-Core-Lib#installation).
+1. Install the [DFP Android SDK](https://developers.google.com/mobile-ads-sdk/docs/dfp/android/quick-start).
+1. Place the [MobFox-Android-DFP-Adapter.jar](https://github.com/mobfox/MobFox-Android-SDK-Core-Lib/tree/master/thirdPartyNetworks/DFP) in your application's libs folder
+(next to your src folder) and add it as a dependency in your gradle.build file.
+1. Setup DFP Custom Events in your MobFox [control panel](http://help.mobfox.com/Publisher-Platform/47691859/Third-Party-Ad-Networks.htm).
+1. Integrate the [Banner](https://github.com/mobfox/MobFox-Android-SDK-Core-Lib#banner) or [Interstitial](https://github.com/mobfox/MobFox-Android-SDK-Core-Lib#interstitial) you created previously and load it - you should get an ad from the referred DFP AdUnit.  
 
 ## AdColony
 1. Install the [MobFox Android SDK Core](https://github.com/mobfox/MobFox-Android-SDK-Core-Lib).
