@@ -3,7 +3,7 @@
 * [MoPub](#mopub)
 * [AdMob](#admob)
 * [DFP](#dfp)
-* [AdColony](#AdColony)
+* [AdColony](#adcolony)
 * [Vungle](#vungle)
 * [Woobi](#woobi)
 * [Facebook](#facebook)
