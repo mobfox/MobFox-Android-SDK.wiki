@@ -9,6 +9,7 @@
 * [Vungle](#vungle)
 * [Woobi](#woobi)
 * [Facebook](#facebook)
+* [Amazon](#amazon)
 * [Writing Custom Events](#writing-custom-events)
 
 <!-- toc stop -->
@@ -100,6 +101,14 @@ WoobiMobFox.setWoobiClientId method.
 (next to your src folder) and add it as a dependency in your gradle.build file.
 1. Setup Facebook Custom Events in your MobFox [control panel](http://help.mobfox.com/Publisher-Platform/47691859/Third-Party-Ad-Networks.htm).
 1. Integrate a MobFox [banner](https://github.com/mobfox/MobFox-Android-SDK-Core-Lib#banner) or [Interstitial](https://github.com/mobfox/MobFox-Android-SDK-Core-Lib#interstitial) and load it with the custom event publication ID (step 4) - you should get an ad from the referred Facebook network.
+
+## Amazon
+1. Install the [MobFox Android SDK Core](https://github.com/mobfox/MobFox-Android-SDK-Core-Lib).
+1. Install the [Amazon Android SDK](https://aws.amazon.com/mobile/sdk/).
+1. Place the [MobFox-Android-Amazon-Adapter.jar](https://github.com/mobfox/MobFox-Android-SDK-Core-Lib/tree/master/thirdPartyNetworks/Facebook) in your application's libs folder
+(next to your src folder) and add it as a dependency in your gradle.build file.
+1. Setup Amazon Custom Events in your MobFox [control panel](http://help.mobfox.com/Publisher-Platform/47691859/Third-Party-Ad-Networks.htm).
+1. Integrate a MobFox [banner](https://github.com/mobfox/MobFox-Android-SDK-Core-Lib#banner) or [Interstitial](https://github.com/mobfox/MobFox-Android-SDK-Core-Lib#interstitial) and load it with the custom event publication ID (step 4) - you should get an ad from the referred Amazon network.
 
 ## Writing Custom Events
 [Writing Custom Events](Writing-Custom-Events)
