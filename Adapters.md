@@ -66,9 +66,11 @@ The data will be appended to your MobFox request.
 More AdMob custom event documentation can be found here: https://developers.google.com/admob/android/custom-events.
 
 #DFP
+DFP uses the same adapter as AdMob.
+
 1. Install the [MobFox Android SDK Core](https://github.com/mobfox/MobFox-Android-SDK-Core-Lib).
 1. Install the [DFP Android SDK](https://developers.google.com/mobile-ads-sdk/docs/dfp/android/quick-start).
-1. Place the [MobFox-Android-DFP-Adapter.jar](https://github.com/mobfox/MobFox-Android-SDK-Core-Lib/tree/master/thirdPartyNetworks/DFP) in your application's libs folder
+1. Place the [MobFox-Android-AdMob-Adapter.jar](https://github.com/mobfox/MobFox-Android-SDK-Core-Lib/tree/master/thirdPartyNetworks/AdMob) in your application's libs folder
 (next to your src folder) and add it as a dependency in your ```gradle.build``` file.
 1. In your DFP creative select the MobFox network and put in your MobFox publication hash.
 
