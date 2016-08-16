@@ -163,12 +163,12 @@ id must be ```fl_adplaceholder```:
  *  Finally, in your activity, pass the container to event.registerViewForInteraction:  
 ```java
 @Override
-            public void onNativeReady(Native aNative, CustomEventNative event, NativeAd ad) {
-// ...
-                        FrameLayout fl_adplaceholder = (FrameLayout) findViewById(R.id.fl_adplaceholder);
-event.registerViewForInteraction(fl_adplaceholder);
-// ...
-            }
+public void onNativeReady(Native aNative, CustomEventNative event, NativeAd ad) {
+   // ...
+   FrameLayout fl_adplaceholder = (FrameLayout) findViewById(R.id.fl_adplaceholder);
+   event.registerViewForInteraction(fl_adplaceholder);
+   // ...
+}
 ```
 
 ## DFP
