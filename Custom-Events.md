@@ -150,7 +150,18 @@ Once a custom event is set up for a specific network, MobFox banners, interstiti
     </LinearLayout>
 </com.google.android.gms.ads.formats.NativeAppInstallAdView>
 ```
- *  Under ```All Apps``` select your app.
+ *  In you application's layout add a container for the Native ad (FrameLayout - recommended).  
+id must be ```fl_adplaceholder```:  
+```xml
+
+<FrameLayout
+        android:id="@+id/fl_adplaceholder"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp" />
+```
+ *  Finally, in your activity, pass the container to event.registerViewForInteraction:  
+
  *  On the relevant ```Ad Unit```, click the ```ad sources``` link.
  *  Click the ```+ New ad network``` button.
  *  Select the MobFox network from the available ad networks list.
