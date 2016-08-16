@@ -161,12 +161,12 @@ id must be ```fl_adplaceholder```:
         android:layout_marginTop="16dp" />
 ```
  *  Finally, in your activity, pass the container to event.registerViewForInteraction:  
+```java
+// ...
 
- *  On the relevant ```Ad Unit```, click the ```ad sources``` link.
- *  Click the ```+ New ad network``` button.
- *  Select the MobFox network from the available ad networks list.
- *  Fill in:
-    * ```Publisher Site ID``` - your MobFox publication hash.
+FrameLayout fl_adplaceholder = (FrameLayout) findViewById(R.id.fl_adplaceholder);
+event.registerViewForInteraction(fl_adplaceholder);
+```
 
 ## DFP
 1. Install the [MobFox Android SDK Core](https://github.com/mobfox/MobFox-Android-SDK-Core-Lib#installation).
