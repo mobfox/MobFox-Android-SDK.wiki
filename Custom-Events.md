@@ -34,6 +34,14 @@ Once a custom event is set up for a specific network, MobFox banners, interstiti
 1. Setup AdMob Custom Events in your MobFox [control panel](http://help.mobfox.com/Publisher-Platform/47691859/Third-Party-Ad-Networks.htm).
 1. Integrate the [Banner](https://github.com/mobfox/MobFox-Android-SDK-Core-Lib), [Interstitial](https://github.com/mobfox/MobFox-Android-SDK-Core-Lib) or [Native](https://github.com/mobfox/MobFox-Android-SDK-Core-Lib) ads you created previously and load it - you should get an ad from the referred AdMob AdUnit.
 1. When expecting an AdMob Native ad please follow these instructions: 
+ *  Create a new layout in your res/layout folder. Call it ```ad_app_installed```.
+sdsd
+ *  Under ```All Apps``` select your app.
+ *  On the relevant ```Ad Unit```, click the ```ad sources``` link.
+ *  Click the ```+ New ad network``` button.
+ *  Select the MobFox network from the available ad networks list.
+ *  Fill in:
+    * ```Publisher Site ID``` - your MobFox publication hash.
 
 ## DFP
 1. Install the [MobFox Android SDK Core](https://github.com/mobfox/MobFox-Android-SDK-Core-Lib#installation).
