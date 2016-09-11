@@ -1,6 +1,4 @@
-# Plugins
-
-## Unity Plugin
+# Unity Plugin
 
 This feature lets you develop with unity and use MobFox's SDK.
 
