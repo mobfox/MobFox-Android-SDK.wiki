@@ -63,7 +63,6 @@ The data will be appended to your MobFox request.
     * ```Publisher Site ID``` - your MobFox publication hash.
 
 ![AdMob Set up Custom Native Network](https://raw.githubusercontent.com/mobfox/MobFox-Android-SDK-Core-Lib/master/resources/newAdmobAdapter.png)
-More AdMob custom event documentation can be found here: https://developers.google.com/admob/android/custom-events.
 
 #DFP
 DFP uses the same adapter as AdMob.
