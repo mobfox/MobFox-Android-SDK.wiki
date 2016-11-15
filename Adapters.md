@@ -74,10 +74,8 @@ The data will be appended to your MobFox request.
 For more see [Smaato wiki](https://wiki.smaato.com/display/SPX/Android#Android-CustomMediationNetworkAdapterAd).
  *  In ```edit line item``` enter the following:
     * for banner ads: Class name: ```com.mobfox.adapter.MobFoxAdapter```, Method Name: ```loadCustomBanner```, Custom Data: ```{"AD_UNIT_ID": "<your-publication-hash>"}``` - More custom data can be added, AD_UNIT_ID is the required minimum. See [Smaato wiki](https://wiki.smaato.com/display/SPX/Android) for more information.
-
 ![Smaato Set up MobFox Custom Banner Network](https://raw.githubusercontent.com/mobfox/MobFox-Android-SDK-Core-Lib/master/resources/smaatobanneradapter.png)
     * for interstitial ads: Class name: ```com.mobfox.adapter.MobFoxInterstitialAdapter```, Method Name: ```loadCustomInterstitial```, Custom Data: ```{"AD_UNIT_ID": "<your-publication-hash>"}```.
-
 ![Smaato Set up MobFox Custom Interstitial Network](https://raw.githubusercontent.com/mobfox/MobFox-Android-SDK-Core-Lib/master/resources/smaatointerstitialadapter.png)
 
 
