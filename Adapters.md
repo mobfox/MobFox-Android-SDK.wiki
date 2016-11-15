@@ -71,8 +71,9 @@ The data will be appended to your MobFox request.
 (next to your src folder) and add it as a dependency in your ```gradle.build``` file.
 1. In your Smaato console:
  *  In the ```networks``` tab, select ```custom sdk network``` and NOT MobFox network (deprecated).
-[Smaato wiki](https://wiki.smaato.com/display/SPX/Android#Android-CustomMediationNetworkAdapterAd).
- *  Under ```All Apps``` select your app.
+For more see [Smaato wiki](https://wiki.smaato.com/display/SPX/Android#Android-CustomMediationNetworkAdapterAd).
+ *  In ```edit line item``` enter the following:
+    * for banner ads: Class name: ```com.mobfox.adapter.MobFoxAdapter```, Method Name: ```loadCustomBanner```, Custom Data: ```{"AD_UNIT_ID": "8769bb5eb962eb39170fc5d8930706a9"}``` - More custom data can be added, AD_UNIT_ID is the required minimum. See Smaato wiki for more information.
  *  On the relevant ```Ad Unit```, click the ```ad sources``` link.
  *  Click the ```+ New ad network``` button.
  *  Select the MobFox network from the available ad networks list.
