@@ -192,7 +192,6 @@ public void onNativeReady(Native aNative, CustomEventNative event, NativeAd ad) 
        android:value="<your-applovin-sdk-key>"  />
 ```
 There's no need to fill the 'netwrokId' field in MobFox console as the key is taken from the manifest file.
-
 1. Integrate the [Interstitial](https://github.com/mobfox/MobFox-Android-SDK-Core-Lib#interstitial) you created previously and load it - you should get an ad from the referred AppLovin AdUnit.
 
 ## Chartboost
