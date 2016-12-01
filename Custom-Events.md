@@ -186,12 +186,10 @@ public void onNativeReady(Native aNative, CustomEventNative event, NativeAd ad) 
 1. Place the [MobFox-Android-AppLovin-Adapter.jar](https://github.com/mobfox/MobFox-Android-SDK-Core-Lib/tree/master/thirdPartyNetworks/AppLovin) in your application's libs folder
 (next to your src folder) and add it as a dependency in your gradle.build file.
 1. Setup AppLovin Custom Events in your MobFox [control panel](http://help.mobfox.com/Publisher-Platform/47691859/Third-Party-Ad-Networks.htm).
-1. Place your AppLovin sdk key in your androidManifest.xml file as written in AppLovin documentation.
-```java
+1. Place your AppLovin sdk key in your androidManifest.xml file as written in AppLovin documentation.```java
 <meta-data android:name="applovin.sdk.key"
        android:value="<your-applovin-sdk-key>"  />
-```
-There's no need to fill the 'netwrokId' field in MobFox console as the key is taken from the manifest file.
+```There's no need to fill the 'netwrokId' field in MobFox console as the key is taken from the manifest file.
 1. Setup AppLovin Custom Events in your MobFox [control panel](http://help.mobfox.com/Publisher-Platform/47691859/Third-Party-Ad-Networks.htm).
 1. Integrate the [Interstitial](https://github.com/mobfox/MobFox-Android-SDK-Core-Lib#interstitial) you created previously and load it - you should get an ad from the referred AppLovin AdUnit.
 
