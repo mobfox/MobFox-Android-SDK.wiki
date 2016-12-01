@@ -179,6 +179,20 @@ public void onNativeReady(Native aNative, CustomEventNative event, NativeAd ad) 
 1. Setup DFP Custom Events in your MobFox [control panel](http://help.mobfox.com/Publisher-Platform/47691859/Third-Party-Ad-Networks.htm).
 1. Integrate the [Banner](https://github.com/mobfox/MobFox-Android-SDK-Core-Lib#banner) or [Interstitial](https://github.com/mobfox/MobFox-Android-SDK-Core-Lib#interstitial) you created previously and load it - you should get an ad from the referred DFP AdUnit.
 
+## AppLovin
+1. Install the [MobFox Android SDK Core](https://github.com/mobfox/MobFox-Android-SDK-Core-Lib#installation).
+1. Install the [AppLovin Android SDK](https://www.applovin.com/integration#androidIntegration).
+1. Place the [MobFox-Android-AppLovin-Adapter.jar](https://github.com/mobfox/MobFox-Android-SDK-Core-Lib/tree/master/thirdPartyNetworks/AppLovin) in your application's libs folder
+(next to your src folder) and add it as a dependency in your gradle.build file.
+1. Setup AppLovin Custom Events in your MobFox [control panel](http://help.mobfox.com/Publisher-Platform/47691859/Third-Party-Ad-Networks.htm).
+1. Place your AppLovin sdk key in your androidManifest.xml file as written in AppLovin documentation.
+```java
+<meta-data android:name="applovin.sdk.key"
+       android:value="<your-applovin-sdk-key>"  />
+```
+There's no need to fill the 'netwrokid' field as the key is taken from the manifest file.
+1. Integrate the [Interstitial](https://github.com/mobfox/MobFox-Android-SDK-Core-Lib#interstitial) you created previously and load it - you should get an ad from the referred AppLovin AdUnit.
+
 ## Chartboost
 1. Install the [MobFox Android SDK Core](https://github.com/mobfox/MobFox-Android-SDK-Core-Lib#installation).
 1. Install the [Chartboost Android SDK](https://answers.chartboost.com/hc/en-us/articles/201219545-Download-Integrate-the-Chartboost-SDK-for-Android).
