@@ -3,6 +3,7 @@
 * [MoPub](#mopub)
 * [AdMob](#admob)
 * [DFP](#dfp)
+* [AppLovin](#applovin)
 * [Chartboost](#chartboost)
 * [AdColony](#adcolony)
 * [Supersonic](#supersonic)
