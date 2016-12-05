@@ -26,7 +26,22 @@ Once a custom event is set up for a specific network, MobFox banners, interstiti
 (next to your src folder) and add it as a dependency in your gradle.build file.
 1. Setup MoPub Custom Events in your MobFox [control panel](http://help.mobfox.com/Publisher-Platform/47691859/Third-Party-Ad-Networks.htm).
 1. Integrate the [Banner](https://github.com/mobfox/MobFox-Android-SDK-Core-Lib#banner) or [Interstitial](https://github.com/mobfox/MobFox-Android-SDK-Core-Lib#interstitial) you created previously and load it - you should get an ad from the referred MoPub AdUnit.
-1.  for [Native](https://github.com/mobfox/MobFox-Android-SDK-Core-Lib#native-ad), make sure you call ```java nativeAd.prepare ``` inside ```java onNativeLoad ``` override.
+1.  for [Native](https://github.com/mobfox/MobFox-Android-SDK-Core-Lib#native-ad), make sure you call ``` nativeAd.prepare ``` inside ``` onNativeLoad ``` override. ```prepare``` adds a click listener to the View argument and fires the impression pixel necessary to count the impression.
+```
+MoPubNative moPubNative = new MoPubNative(this, "<custom-event-adunit>", new MoPubNative.MoPubNativeNetworkListener() {
+            @Override
+            public void onNativeLoad(NativeAd nativeAd) {
+                //make sure you call this method
+                nativeAd.prepare(findViewById(R.id.your-layout));
+                ...
+            }
+
+            @Override
+            public void onNativeFail(NativeErrorCode errorCode) {
+                ...
+            }
+        });
+```
 
 ## AdMob
 1. Install the [MobFox Android SDK Core](https://github.com/mobfox/MobFox-Android-SDK-Core-Lib).
