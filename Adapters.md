@@ -17,6 +17,10 @@ Use your required MobFox's publication hash.
 1. For interstitial (fullscreen) ads use this CUSTOM EVENT CLASS ```com.mobfox.sdk.adapters.MoPubInterstitialAdapter```
 and in CUSTOM EVENT CLASS DATA input: 
 ```{"invh":"<your-publication-hash>"}```
+1. For native ads use this CUSTOM EVENT CLASS
+```sdk.mobfox.com.adapters.MoPubNativeAdapter```
+and in CUSTOM EVENT CLASS DATA input: 
+```{"invh":"<your-publication-hash>"}```
 Use your required MobFox's publication hash.
 ![MoPub Set up Custom Native Network](https://raw.githubusercontent.com/mobfox/MobFox-Android-SDK-Core-Lib/master/resources/mopubAdapter.png)
 1. Now, when calling your MoPub ads, you should get the respective MobFox ads.
