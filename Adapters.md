@@ -17,8 +17,7 @@ Use your required MobFox's publication hash.
 1. For interstitial (fullscreen) ads use this CUSTOM EVENT CLASS ```com.mobfox.sdk.adapters.MoPubInterstitialAdapter```
 and in CUSTOM EVENT CLASS DATA input: 
 ```{"invh":"<your-publication-hash>"}```
-1. For native ads use this CUSTOM EVENT CLASS
-```sdk.mobfox.com.adapters.MoPubNativeAdapter```
+1. For native ads use this CUSTOM EVENT CLASS ```com.mobfox.sdk.adapters.MoPubNativeAdapter```
 and in CUSTOM EVENT CLASS DATA input: 
 ```{"invh":"<your-publication-hash>"}```
 Use your required MobFox's publication hash.
