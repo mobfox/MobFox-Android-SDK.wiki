@@ -23,6 +23,22 @@ and in CUSTOM EVENT CLASS DATA input:
 ```{"invh":"<your-publication-hash>"}```.
 Use your required MobFox's publication hash.
 ![MoPub Set up Custom Native Network](https://raw.githubusercontent.com/mobfox/MobFox-Android-SDK-Core-Lib/master/resources/mopubAdapter.png)
+make sure you call ``` nativeAd.prepare ``` inside ``` onNativeLoad ``` override. ```prepare``` adds a click listener to the View argument and fires the impression pixel necessary to count the impression.
+```
+MoPubNative moPubNative = new MoPubNative(this, "<custom-event-adunit>", new MoPubNative.MoPubNativeNetworkListener() {
+            @Override
+            public void onNativeLoad(NativeAd nativeAd) {
+                //make sure you call this method
+                nativeAd.prepare(findViewById(R.id.your-layout));
+                ...
+            }
+
+            @Override
+            public void onNativeFail(NativeErrorCode errorCode) {
+                ...
+            }
+        });
+```
 1. Now, when calling your MoPub ads, you should get the respective MobFox ads.
 1. Extra data can be passed to MobFox using the MoPub's localExtras object. 
 "gender", "age" and "location" are supported at the moment.
