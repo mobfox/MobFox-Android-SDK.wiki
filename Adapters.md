@@ -18,7 +18,7 @@ Use your required MobFox's publication hash.
 and in CUSTOM EVENT CLASS DATA input: 
 ```{"invh":"<your-publication-hash>"}```.
 Use your required MobFox's publication hash.
-1. For native ads use this CUSTOM EVENT CLASS ```com.mobfox.sdk.adapters.MoPubNativeAdapter```
+1. For native ads use this CUSTOM EVENT CLASS ```com.mobfox.sdk.adapters.MoPubNativeAdAdapter```
 and in CUSTOM EVENT CLASS DATA input: 
 ```{"invh":"<your-publication-hash>"}```.
 Use your required MobFox's publication hash.
