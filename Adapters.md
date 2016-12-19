@@ -18,11 +18,11 @@ Use your required MobFox's publication hash.
 and in CUSTOM EVENT CLASS DATA input: 
 ```{"invh":"<your-publication-hash>"}```.
 Use your required MobFox's publication hash.
+![MoPub Set up Custom Native Network](https://raw.githubusercontent.com/mobfox/MobFox-Android-SDK-Core-Lib/master/resources/mopubAdapter.png)
 1. For native ads use this CUSTOM EVENT CLASS ```com.mobfox.sdk.adapters.MoPubNativeAdAdapter```
 and in CUSTOM EVENT CLASS DATA input: 
 ```{"invh":"<your-publication-hash>"}```.
 Use your required MobFox's publication hash.
-![MoPub Set up Custom Native Network](https://raw.githubusercontent.com/mobfox/MobFox-Android-SDK-Core-Lib/master/resources/mopubAdapter.png)
 make sure you call ``` nativeAd.prepare ``` inside ``` onNativeLoad ``` override. ```prepare``` adds a click listener to the View argument and fires the impression pixel necessary to count the impression.
 ```
 MoPubNative moPubNative = new MoPubNative(this, "<custom-event-adunit>", new MoPubNative.MoPubNativeNetworkListener() {
