@@ -5,7 +5,7 @@ Adapters enable you to use the MobFox SDK inside other ad networks SDK's that yo
 | MoPub      | [Yes](https://github.com/mobfox/MobFox-Android-SDK/wiki/Adapters#mopub)  | [Yes](https://github.com/mobfox/MobFox-Android-SDK/wiki/Adapters#mopub) | [Yes](https://github.com/mobfox/MobFox-Android-SDK/wiki/Adapters#mopub) |
 | AdMob      | [Yes](https://github.com/mobfox/MobFox-Android-SDK/wiki/Adapters#admob)                                                                      | [Yes] (https://github.com/mobfox/MobFox-Android-SDK/wiki/Adapters#admob)                                                                      | -                                                                       |
 | Smaato     | [Yes](https://github.com/mobfox/MobFox-Android-SDK/wiki/Adapters#smaato) |[Yes](https://github.com/mobfox/MobFox-Android-SDK/wiki/Adapters#smaato)                                                                      | [Yes](https://github.com/mobfox/MobFox-Android-SDK/wiki/Adapters#smaato)                                                                      |
-| DFP        | [Yes](https://github.com/mobfox/MobFox-Android-SDK/wiki/Adapters#dfp)                                                                        | [Yes](https://github.com/mobfox/MobFox-Android-SDK/wiki/Adapters#dfp) 
+| DFP        | [Yes](https://github.com/mobfox/MobFox-Android-SDK/wiki/Adapters#dfp)                                                                        | [Yes](https://github.com/mobfox/MobFox-Android-SDK/wiki/Adapters#dfp) | -                                                                       |
 
 # MoPub
 
