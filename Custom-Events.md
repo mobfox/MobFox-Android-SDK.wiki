@@ -1,23 +1,23 @@
-<!-- toc -->
-
-* [MoPub](#mopub)
-* [AdMob](#admob)
-* [DFP](#dfp)
-* [AppLovin](#applovin)
-* [Chartboost](#chartboost)
-* [AdColony](#adcolony)
-* [Supersonic](#supersonic)
-* [Vungle](#vungle)
-* [Woobi](#woobi)
-* [Facebook](#facebook)
-* [Amazon](#amazon)
-* [Millenial](#millenial)
-* [Startapp](#startapp)
-* [Writing Custom Events](#writing-custom-events)
-
-<!-- toc stop -->
-
 Once a custom event is set up for a specific network, MobFox banners, interstitials and natives will get ads from that network in addition to ads from MobFox, increasing your fill rate.
+
+| Ad Network | Banner                                                                           | Interstitial                                                                      | Native                                                                       |
+|------------|----------------------------------------------------------------------------------|-----------------------------------------------------------------------------------|------------------------------------------------------------------------------|
+| MoPub      | [Yes](https://github.com/mobfox/MobFox-Android-SDK/wiki/Custom-Events#mopub)     | [Yes](https://github.com/mobfox/MobFox-Android-SDK/wiki/Custom-Events#mopub)      | [Yes](https://github.com/mobfox/MobFox-Android-SDK/wiki/Custom-Events#mopub) |
+| AdMob      | [Yes](https://github.com/mobfox/MobFox-Android-SDK/wiki/Custom-Events#admob)     | [Yes](https://github.com/mobfox/MobFox-Android-SDK/wiki/Custom-Events#admob)      | [Yes](https://github.com/mobfox/MobFox-Android-SDK/wiki/Custom-Events#admob) |
+| Smaato     | -                                                                                | -                                                                                 | -                                                                            |
+| DFP        | [Yes](https://github.com/mobfox/MobFox-Android-SDK/wiki/Custom-Events#dfp)       | [Yes](https://github.com/mobfox/MobFox-Android-SDK/wiki/Custom-Events#dfp)        | -                                                                            |
+| AppLovin   | -                                                                                | [Yes](https://github.com/mobfox/MobFox-Android-SDK/wiki/Custom-Events#applovin)   | -                                                                            |
+| Chartboost | -                                                                                | [Yes](https://github.com/mobfox/MobFox-Android-SDK/wiki/Custom-Events#chartboost) | -                                                                            |
+| AdColony   | -                                                                                | [Yes](https://github.com/mobfox/MobFox-Android-SDK/wiki/Custom-Events#adcolony)   | -                                                                            |
+| Supersonic | -                                                                                | [Yes](https://github.com/mobfox/MobFox-Android-SDK/wiki/Custom-Events#supersonic) | -                                                                            |
+| Vungle     | -                                                                                | [Yes](https://github.com/mobfox/MobFox-Android-SDK/wiki/Custom-Events#vungle)     | -                                                                            |
+| Woobi      | -                                                                                | [Yes](https://github.com/mobfox/MobFox-Android-SDK/wiki/Custom-Events#woobi)      | -                                                                            |
+| Facebook   | [Yes](https://github.com/mobfox/MobFox-Android-SDK/wiki/Custom-Events#facebook)  | [Yes](https://github.com/mobfox/MobFox-Android-SDK/wiki/Custom-Events#facebook)   | -                                                                            |
+| Amazon     | [Yes](https://github.com/mobfox/MobFox-Android-SDK/wiki/Custom-Events#amazon)    | [Yes](https://github.com/mobfox/MobFox-Android-SDK/wiki/Custom-Events#amazon)     | -                                                                            |
+| Millenial  | [Yes](https://github.com/mobfox/MobFox-Android-SDK/wiki/Custom-Events#millenial) | [Yes](https://github.com/mobfox/MobFox-Android-SDK/wiki/Custom-Events#millenial)  | -                                                                            |
+| Startapp   | [Yes](https://github.com/mobfox/MobFox-Android-SDK/wiki/Custom-Events#startapp)  | [Yes](https://github.com/mobfox/MobFox-Android-SDK/wiki/Custom-Events#startapp)   | -                                                                            |
+
+* [Writing Custom Events](#writing-custom-events)
 
 ## MoPub
 1. Install the [MobFox Android SDK Core](https://github.com/mobfox/MobFox-Android-SDK-Core-Lib#installation).
