@@ -1,5 +1,12 @@
 Adapters enable you to use the MobFox SDK inside other ad networks SDK's that you are using. This way you can display MobFox ads in addition to ads from other host networks.
 
+| Ad Network | Banner                                                                   | Interstitial                                                            | Native                                                                  |
+|------------|--------------------------------------------------------------------------|-------------------------------------------------------------------------|-------------------------------------------------------------------------|
+| MoPub      | [Yes](https://github.com/mobfox/MobFox-Android-SDK/wiki/Adapters#mopub)  | [Yes](https://github.com/mobfox/MobFox-Android-SDK/wiki/Adapters#mopub) | [Yes](https://github.com/mobfox/MobFox-Android-SDK/wiki/Adapters#mopub) |
+| AdMob      | [Yes](https://github.com/mobfox/MobFox-Android-SDK/wiki/Adapters#admob)                                                                      | [Yes] (https://github.com/mobfox/MobFox-Android-SDK/wiki/Adapters#admob)                                                                      | -                                                                       |
+| Smaato     | [Yes](https://github.com/mobfox/MobFox-Android-SDK/wiki/Adapters#smaato) |[Yes](https://github.com/mobfox/MobFox-Android-SDK/wiki/Adapters#smaato)                                                                      | [Yes](https://github.com/mobfox/MobFox-Android-SDK/wiki/Adapters#smaato)                                                                      |
+| DFP        | [Yes](https://github.com/mobfox/MobFox-Android-SDK/wiki/Adapters#dfp)                                                                        | [Yes](https://github.com/mobfox/MobFox-Android-SDK/wiki/Adapters#dfp) 
+
 # MoPub
 
 1. Install the [MobFox Android SDK Core](https://github.com/mobfox/MobFox-Android-SDK-Core-Lib#installation).
