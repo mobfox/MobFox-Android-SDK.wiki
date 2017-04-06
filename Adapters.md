@@ -91,7 +91,7 @@ The data will be appended to your MobFox request.
 
 ![AdMob Set up Custom Native Network](https://raw.githubusercontent.com/mobfox/MobFox-Android-SDK-Core-Lib/master/resources/newAdmobAdapter.png)
 
-#Smaato
+# Smaato
 1. Install the [MobFox Android SDK Core](https://github.com/mobfox/MobFox-Android-SDK-Core-Lib).
 1. Install the [Smaato Android SDK](https://www.smaato.com/resources/sdks/#download).
 1. Place the [MobFox-Android-Smaato-Adapter.jar](https://github.com/mobfox/MobFox-Android-SDK-Core-Lib/tree/master/thirdPartyNetworks/Smaato) in your application's libs folder
