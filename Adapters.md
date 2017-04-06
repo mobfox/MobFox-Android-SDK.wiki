@@ -75,7 +75,7 @@ moPubView.setLocalExtras(localExtras);
 ```
 The data will be appended to your MobFox request.
 
-#AdMob
+# AdMob
 1. Install the [MobFox Android SDK Core](https://github.com/mobfox/MobFox-Android-SDK-Core-Lib).
 1. Install the [AdMob Android SDK](https://developers.google.com/admob/android/download).
 1. Place the [MobFox-Android-AdMob-Adapter.jar](https://github.com/mobfox/MobFox-Android-SDK-Core-Lib/tree/master/thirdPartyNetworks/AdMob) in your application's libs folder
@@ -106,7 +106,7 @@ For more see [Smaato wiki](https://wiki.smaato.com/display/SPX/Android#Android-C
 ![Smaato Set up MobFox Custom Interstitial Network](https://raw.githubusercontent.com/mobfox/MobFox-Android-SDK-Core-Lib/master/resources/smaatointerstitialadapter.png)
 
 
-#DFP
+# DFP
 DFP uses the same adapter as AdMob.
 
 1. Install the [MobFox Android SDK Core](https://github.com/mobfox/MobFox-Android-SDK-Core-Lib).
