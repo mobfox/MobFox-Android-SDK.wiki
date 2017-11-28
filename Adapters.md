@@ -81,6 +81,8 @@ The data will be appended to your MobFox request.
 1. Place the [MobFox-Android-AdMob-Adapter.jar](https://github.com/mobfox/MobFox-Android-SDK-Core-Lib/tree/master/thirdPartyNetworks/AdMob) in your application's libs folder
 (next to your src folder) and add it as a dependency in your ```gradle.build``` file.
 1. In your AdMob control panel:
+
+**For Interstitial/Banner Ads**
  *  Click the ```Monetize``` tab.
  *  Under ```All Apps``` select your app.
  *  On the relevant ```Ad Unit```, click the ```ad sources``` link.
@@ -88,8 +90,26 @@ The data will be appended to your MobFox request.
  *  Select the MobFox network from the available ad networks list.
  *  Fill in:
     * ```Publisher Site ID``` - your MobFox publication hash.
+ *  Click ```CONTINUE```
+
 
 ![AdMob Set up Custom Native Network](https://raw.githubusercontent.com/mobfox/MobFox-Android-SDK-Core-Lib/master/resources/newAdmobAdapter.png)
+
+
+
+**For Rewarded Video Ads**
+
+ *  Click the ```Monetize``` tab.
+ *  Under ```All Apps``` select your app.
+ *  On the relevant ```Rewarded Ad Unit```, click the ```ad sources``` link.
+ *  Click the ```+ NEW AD NETWORK``` button.
+ *  Click the ```+ CUSTOM EVENT``` button.
+ *  Fill in:
+    * ```Class Name``` - ```com.mobfox.adapter.MobFoxAdapter ```
+    * ```Label``` - a name for the custom event.
+    * ```Parameter``` - your MobFox publication hash.
+ *  Click ```CONTINUE```
+
 
 # Smaato
 1. Install the [MobFox Android SDK Core](https://github.com/mobfox/MobFox-Android-SDK-Core-Lib).
