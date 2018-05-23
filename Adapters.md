@@ -1,3 +1,4 @@
+
 Adapters enable you to use the MobFox SDK inside other ad networks SDK's that you are using. This way you can display MobFox ads in addition to ads from other host networks.
 
 | Ad Network | Banner | Interstitial | Native | Rewarded |
@@ -109,6 +110,23 @@ The data will be appended to your MobFox request.
     * ```Label``` - a name for the custom event.
     * ```Parameter``` - your MobFox publication hash.
  *  Click ```CONTINUE```
+
+**GDPR**
+```
+  
+AdView mAdView = (AdView) findViewById(R.id.adView);  
+Bundle bundle = new Bundle();  
+bundle.putBoolean("gdpr", true);  
+bundle.putString("gdpr_consent", "kokojumbo");  
+  
+  
+AdRequest adRequest = new AdRequest.Builder()  
+        .addTestDevice("SEE_YOUR_LOGCAT_TO_GET_YOUR_DEVICE_ID")  
+        .addNetworkExtrasBundle(MobFoxAdapter.class, bundle)  
+        .build();  
+  
+mAdView.loadAd(adRequest);
+```
 
 
 # Smaato
