@@ -76,6 +76,10 @@ moPubView.setLocalExtras(localExtras);
 ```
 The data will be appended to your MobFox request.
 
+**- GDPR**
+
+To comply with the latest GDPR follow the [instructions](https://developers.mopub.com/docs/android/gdpr/) given by MoPub.
+
 # AdMob
 1. Install the [MobFox Android SDK Core](https://github.com/mobfox/MobFox-Android-SDK-Core-Lib).
 1. Install the [AdMob Android SDK](https://developers.google.com/admob/android/download).
@@ -83,7 +87,7 @@ The data will be appended to your MobFox request.
 (next to your src folder) and add it as a dependency in your ```gradle.build``` file.
 1. In your AdMob control panel:
 
-**For Interstitial/Banner Ads**
+**- For Interstitial/Banner Ads**
  *  Click the ```Monetize``` tab.
  *  Under ```All Apps``` select your app.
  *  On the relevant ```Ad Unit```, click the ```ad sources``` link.
@@ -98,7 +102,7 @@ The data will be appended to your MobFox request.
 
 
 
-**For Rewarded Video Ads**
+**- For Rewarded Video Ads**
 
  *  Click the ```Monetize``` tab.
  *  Under ```All Apps``` select your app.
@@ -111,13 +115,17 @@ The data will be appended to your MobFox request.
     * ```Parameter``` - your MobFox publication hash.
  *  Click ```CONTINUE```
 
-**GDPR**
+**-GDPR**
+
+
+
+To comply with the latest GDPR follow the example below:
+
 ```
-  
 AdView mAdView = (AdView) findViewById(R.id.adView);  
 Bundle bundle = new Bundle();  
 bundle.putBoolean("gdpr", true);  
-bundle.putString("gdpr_consent", "kokojumbo");  
+bundle.putString("gdpr_consent", <your-consented-vendor-list>);  
   
   
 AdRequest adRequest = new AdRequest.Builder()  
